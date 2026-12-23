@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-23T08:16:51.074826+00:00",
+  "scraped_at": "2026-12-23T15:51:20.445381+00:00",
   "source_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search?onlineSiteId=0&activity_select_param=2&viewMode=list&activity_keyword=pickleball",
   "session_count": 8,
   "sessions": [
@@ -13,8 +13,8 @@
       "location": "Memorial Park",
       "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
       "status": "Open",
-      "spots_left": 93,
-      "spots_taken": 11,
+      "spots_left": 90,
+      "spots_taken": 14,
       "spots_total": 104,
       "activity_number": "7912.031",
       "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108302?locale=en-US",
@@ -51,7 +51,7 @@
       "spots_taken": 56,
       "spots_total": 104,
       "activity_number": "7912.026",
-      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108325?locale=en-US",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108325?wishlist_id=0&locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-weds-dec-23/108325?locale=en-US"
     },
     {
@@ -68,7 +68,7 @@
       "spots_taken": 0,
       "spots_total": 104,
       "activity_number": "7912.033",
-      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108331?wishlist_id=0&locale=en-US",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108331?locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-weds-dec-30/108331?locale=en-US"
     },
     {
@@ -98,8 +98,8 @@
       "location": "Memorial Park",
       "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
       "status": "Open",
-      "spots_left": 75,
-      "spots_taken": 15,
+      "spots_left": 74,
+      "spots_taken": 16,
       "spots_total": 90,
       "activity_number": "7912.028",
       "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108309?locale=en-US",
@@ -115,8 +115,8 @@
       "location": "Memorial Park",
       "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
       "status": "Open",
-      "spots_left": 89,
-      "spots_taken": 15,
+      "spots_left": 88,
+      "spots_taken": 16,
       "spots_total": 104,
       "activity_number": "7912.029",
       "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108316?locale=en-US",
