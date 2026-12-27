@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-27T08:08:08.416005+00:00",
+  "scraped_at": "2026-12-27T15:25:24.810853+00:00",
   "source_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search?onlineSiteId=0&activity_select_param=2&viewMode=list&activity_keyword=pickleball",
-  "session_count": 9,
+  "session_count": 10,
   "sessions": [
     {
       "id": "108302",
@@ -19,6 +19,23 @@
       "activity_number": "7912.031",
       "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108302?locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-mon-dec-28/108302?locale=en-US"
+    },
+    {
+      "id": "109850",
+      "name": "Pickleball Drop-In, Mon., Jan. 4",
+      "day": "Mon",
+      "date": "2027-01-04",
+      "time": "5:00 PM - 9:30 PM",
+      "date_range": "Mon., January 4, 5pm",
+      "location": "Memorial Park",
+      "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
+      "status": "Open",
+      "spots_left": 104,
+      "spots_taken": 0,
+      "spots_total": 104,
+      "activity_number": "7901.005",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109850?wishlist_id=0&locale=en-US",
+      "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-mon-jan-4/109850?locale=en-US"
     },
     {
       "id": "108326",
@@ -102,7 +119,7 @@
       "spots_taken": 76,
       "spots_total": 104,
       "activity_number": "7912.029",
-      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108316?locale=en-US",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108316?wishlist_id=0&locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-sun-dec-27-session-1/108316?locale=en-US"
     },
     {
@@ -115,11 +132,11 @@
       "location": "Memorial Park",
       "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
       "status": "Open",
-      "spots_left": 28,
-      "spots_taken": 62,
+      "spots_left": 27,
+      "spots_taken": 63,
       "spots_total": 90,
       "activity_number": "7912.030",
-      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108317?locale=en-US",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108317?wishlist_id=0&locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-sun-dec-27-session-2/108317?locale=en-US"
     },
     {
@@ -136,7 +153,7 @@
       "spots_taken": 0,
       "spots_total": 104,
       "activity_number": "7901.003",
-      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109867?wishlist_id=0&locale=en-US",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109867?locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-sun-jan-3-session-1/109867?locale=en-US"
     },
     {
@@ -153,7 +170,7 @@
       "spots_taken": 0,
       "spots_total": 90,
       "activity_number": "7901.004",
-      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109868?wishlist_id=0&locale=en-US",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109868?locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-sun-jan-3-session-2/109868?locale=en-US"
     }
   ]
