@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-29T12:43:15.345850+00:00",
+  "scraped_at": "2026-12-29T20:36:37.998173+00:00",
   "source_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search?onlineSiteId=0&activity_select_param=2&viewMode=list&activity_keyword=pickleball",
-  "session_count": 8,
+  "session_count": 9,
   "sessions": [
     {
       "id": "109850",
@@ -13,8 +13,8 @@
       "location": "Memorial Park",
       "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
       "status": "Open",
-      "spots_left": 100,
-      "spots_taken": 4,
+      "spots_left": 99,
+      "spots_taken": 5,
       "spots_total": 104,
       "activity_number": "7901.005",
       "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109850?locale=en-US",
@@ -34,7 +34,7 @@
       "spots_taken": 25,
       "spots_total": 94,
       "activity_number": "7912.032",
-      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108326?locale=en-US",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/108326?wishlist_id=0&locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-tues-dec-29/108326?locale=en-US"
     },
     {
@@ -51,7 +51,7 @@
       "spots_taken": 0,
       "spots_total": 90,
       "activity_number": "7901.006",
-      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109876?wishlist_id=0&locale=en-US",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109876?locale=en-US",
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-tues-jan-5/109876?locale=en-US"
     },
     {
@@ -72,6 +72,23 @@
       "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-weds-dec-30/108331?locale=en-US"
     },
     {
+      "id": "109880",
+      "name": "Pickleball Drop-In, Weds., Jan. 6",
+      "day": "Wed",
+      "date": "2027-01-06",
+      "time": "5:00 PM - 9:30 PM",
+      "date_range": "Weds., Jan 6, 5pm",
+      "location": "Memorial Park",
+      "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
+      "status": "Open",
+      "spots_left": 104,
+      "spots_taken": 0,
+      "spots_total": 104,
+      "activity_number": "7901.007",
+      "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109880?wishlist_id=0&locale=en-US",
+      "detail_url": "https://apm.activecommunities.com/santamonicarecreation/Activity_Search/pickleball-drop-in-weds-jan-6/109880?locale=en-US"
+    },
+    {
       "id": "109852",
       "name": "Pickleball Drop-In, Sat. Jan. 2, Session 1",
       "day": "Sat",
@@ -81,8 +98,8 @@
       "location": "Memorial Park",
       "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
       "status": "Open",
-      "spots_left": 94,
-      "spots_taken": 10,
+      "spots_left": 92,
+      "spots_taken": 12,
       "spots_total": 104,
       "activity_number": "7901.001",
       "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109852?locale=en-US",
@@ -115,8 +132,8 @@
       "location": "Memorial Park",
       "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
       "status": "Open",
-      "spots_left": 97,
-      "spots_taken": 7,
+      "spots_left": 96,
+      "spots_taken": 8,
       "spots_total": 104,
       "activity_number": "7901.003",
       "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109867?locale=en-US",
@@ -132,8 +149,8 @@
       "location": "Memorial Park",
       "location_full": "1401 Olympic Blvd. Memorial Park Tennis/Pickleball Courts",
       "status": "Open",
-      "spots_left": 85,
-      "spots_taken": 5,
+      "spots_left": 81,
+      "spots_taken": 9,
       "spots_total": 90,
       "activity_number": "7901.004",
       "register_url": "https://anc.apm.activecommunities.com/santamonicarecreation/activity/search/enroll/109868?locale=en-US",
